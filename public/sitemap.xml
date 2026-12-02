@@ -60,4 +60,20 @@
     <priority>0.75</priority>
   </url>
 
+  <!-- 8. Blog & Insights -->
+  <url>
+    <loc>https://sarvamtafoodandspice.com/blog</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- 9. Blog Article: Spice & Seasoning Manufacturing in India -->
+  <url>
+    <loc>https://sarvamtafoodandspice.com/spice-seasoning-manufacturing-india-private-label-guide</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
 </urlset>

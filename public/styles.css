@@ -4162,9 +4162,9 @@ body.shop-page,
 }
 
 .blog-list-container {
-  max-width: 1260px;
+  max-width: 1350px;
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 20px;
 }
 
 .blog-list-header {
@@ -4210,7 +4210,7 @@ body.shop-page,
 .blog-card {
   background: #ffffff;
   border: 1px solid #e5e7eb;
-  border-radius: 6px;
+  border-radius: 0;
   box-shadow: 0 4px 18px rgba(15, 23, 42, 0.04);
   display: flex;
   flex-direction: column;
@@ -4290,7 +4290,7 @@ body.shop-page,
   color: #260802;
   background: #ffffff;
   border: 1px solid #cbd5e1;
-  border-radius: 4px;
+  border-radius: 0;
   text-decoration: none;
   transition: all 0.2s ease;
 }
@@ -4307,7 +4307,7 @@ body.shop-page,
 }
 
 .blog-detail-container {
-  max-width: 1020px;
+  max-width: 1350px;
   margin: 0 auto;
   padding: 0 20px;
 }
@@ -4315,7 +4315,7 @@ body.shop-page,
 .blog-article-card {
   background: #ffffff;
   border: 1px solid #e5e7eb;
-  border-radius: 8px;
+  border-radius: 0;
   box-shadow: 0 6px 28px rgba(15, 23, 42, 0.05);
   overflow: hidden;
 }
@@ -4329,13 +4329,11 @@ body.shop-page,
 .blog-article-banner img {
   width: 100%;
   height: auto;
-  max-height: 520px;
-  object-fit: cover;
   display: block;
 }
 
 .blog-article-content {
-  padding: 40px 54px 54px;
+  padding: 40px 48px 52px;
   font-family: 'Plus Jakarta Sans', sans-serif;
   color: #374151;
 }
@@ -4426,7 +4424,7 @@ body.shop-page,
   background: linear-gradient(135deg, #fdf8ef 0%, #fffaf0 100%);
   border: 1px solid #f3dfb6;
   border-left: 4px solid #d48806;
-  border-radius: 6px;
+  border-radius: 0;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -4458,7 +4456,7 @@ body.shop-page,
   font-family: 'Plus Jakarta Sans', sans-serif;
   font-size: 0.92rem;
   font-weight: 700;
-  border-radius: 4px;
+  border-radius: 0;
   cursor: pointer;
   display: inline-flex;
   align-items: center;
@@ -4473,6 +4471,10 @@ body.shop-page,
 }
 
 @media (max-width: 991px) {
+  .blog-list-container,
+  .blog-detail-container {
+    padding: 0 16px;
+  }
   .blog-grid {
     grid-template-columns: repeat(2, 1fr);
   }
@@ -4482,6 +4484,10 @@ body.shop-page,
 }
 
 @media (max-width: 640px) {
+  .blog-list-container,
+  .blog-detail-container {
+    padding: 0 14px;
+  }
   .blog-list-section {
     padding: 105px 0 65px;
   }

@@ -84,4 +84,12 @@
     <priority>0.75</priority>
   </url>
 
+  <!-- 11. Blog Article: White Label vs Private Label vs Contract Manufacturing -->
+  <url>
+    <loc>https://sarvamtafoodandspice.com/white-label-vs-private-label-vs-contract-manufacturing-spices</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
 </urlset>

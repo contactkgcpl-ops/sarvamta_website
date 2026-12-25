@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shop Online | Pure Ground Spices & Masala | SARVAMTA Food and Spices Private Limited</title>
-  <meta name="description" content="Shop pure ground spices, whole spices, and Makhana with multiple packaging sizes (200g, 500g, 1kg, 5kg, 20kg). Direct factory pricing from SARVAMTA Food and Spices Private Limited.">
+  <title>Shop Pure Spices Online | SARVAMTA Food &amp; Spices</title>
+  <meta name="description" content="Buy 100% pure Red Chilli, Turmeric, Coriander &amp; Kashmiri Chilli Powder in 100g to 1kg packs directly from SARVAMTA Food &amp; Spices.">
   <meta name="keywords" content="SARVAMTA FOOD AND SPICES PRIVATE LIMITED, Shop spices online, Buy Haldi, Marchu, Dhana, Jeera, Mamta Ki Mahek, Indian spices Ahmedabad">
   <meta name="author" content="SARVAMTA Food and Spices Private Limited">
   <meta name="geo.region" content="IN-GJ">
@@ -56,7 +56,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Montserrat:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- FONT AWESOME ICONS -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
 
   <!-- MAIN STYLESHEET -->
   <link rel="stylesheet" href="styles.css?v=2.5">
@@ -68,7 +69,7 @@
     <div class="header-inner">
       <!-- TOP-LEFT TRANSPARENT LOGO -->
       <a href="/" class="top-left-logo-box" id="top-left-logo">
-        <img src="images/logo.png" alt="Sarvamta Spices Logo" class="header-logo-img">
+        <img src="images/logo.webp" alt="Sarvamta Spices Logo" class="header-logo-img" width="500" height="348">
       </a>
 
       <!-- TOP NAVIGATION MENU -->
@@ -172,7 +173,7 @@
   <div id="inquiry-modal" class="modal-backdrop">
     <div class="modal-card-light" style="border-radius:0px !important;">
       <button class="modal-close" onclick="closeInquiryModal()">&times;</button>
-      <img loading="lazy" decoding="async" src="images/logo.png" alt="Sarvamta Logo" class="modal-logo-img">
+      <img loading="lazy" decoding="async" src="images/logo.webp" alt="Sarvamta Logo" class="modal-logo-img" width="500" height="348">
       <h3>Product <span class="text-gold-gradient">Inquiry</span></h3>
       <form action="https://formspree.io/f/mppqdlvg" method="POST">
         <input type="text" name="name" placeholder="Your Full Name *" required class="light-input" style="border-radius:0px !important;">
@@ -200,7 +201,7 @@
         
         <!-- Col 1: Brand Info -->
         <div class="footer-col footer-col-brand">
-          <img loading="lazy" decoding="async" src="images/logo.png" alt="Sarvamta Spices Logo" class="footer-brand-logo">
+          <img loading="lazy" decoding="async" src="images/logo.webp" alt="Sarvamta Spices Logo" class="footer-brand-logo" width="500" height="348">
           <p class="footer-brand-desc">
             SARVAMTA Food and Spices Pvt. Ltd. is a premier spice manufacturer, exporter, and third-party white labeling specialist bringing pure natural taste & aroma to every kitchen.
           </p>
@@ -224,11 +225,11 @@
         <div class="footer-col">
           <h4 class="footer-title">Our Services</h4>
           <ul class="footer-links">
-            <li><a href="shop?category=Whole Spices"><i class="fa-solid fa-chevron-right"></i> Whole Spices</a></li>
-            <li><a href="shop?category=Masala Mix"><i class="fa-solid fa-chevron-right"></i> Blended Spices</a></li>
-            <li><a href="shop?category=Ground Spices"><i class="fa-solid fa-chevron-right"></i> Ground Spices</a></li>
+            <li><a href="products"><i class="fa-solid fa-chevron-right"></i> Whole Spices</a></li>
+            <li><a href="shop"><i class="fa-solid fa-chevron-right"></i> Ground Spices</a></li>
             <li><a href="private-label"><i class="fa-solid fa-chevron-right"></i> White Labeling</a></li>
-            <li><a href="javascript:void(0)" onclick="openInquiryModal('Global Bulk Export')"><i class="fa-solid fa-chevron-right"></i> Global Bulk Export</a></li>
+            <li><a href="how-to-export-spices-from-india-private-label"><i class="fa-solid fa-chevron-right"></i> Global Bulk Export</a></li>
+            <li><a href="spice-seasoning-manufacturing-india-private-label-guide"><i class="fa-solid fa-chevron-right"></i> Private Label Guide</a></li>
           </ul>
         </div>
 
@@ -264,7 +265,7 @@
   </footer>
 
   <!-- SCRIPT INCLUSIONS -->
-  <script src="app.js"></script>
+  <script defer src="app.js"></script>
   
   <!-- SHOP INTERACTION SCRIPT -->
   <script>

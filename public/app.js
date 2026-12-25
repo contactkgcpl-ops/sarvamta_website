@@ -178,7 +178,7 @@ function initHeroVideoSlider() {
 
   let currentIndex = 0;
   let timer = null;
-  const slideDuration = 6000;
+  const slideDuration = 8500;
 
   function loadSlideVideo(slide) {
     if (!slide) return;
@@ -219,12 +219,6 @@ function initHeroVideoSlider() {
     });
 
     currentIndex = index;
-
-    // Smart background preload: preload the next slide's video 2.5s before transition
-    const nextIndex = (index + 1) % slides.length;
-    setTimeout(() => {
-      loadSlideVideo(slides[nextIndex]);
-    }, 2500);
   }
 
   function startAutoPlay() {
@@ -237,11 +231,6 @@ function initHeroVideoSlider() {
   function stopAutoPlay() {
     if (timer) clearInterval(timer);
   }
-
-  // Preload second video 2 seconds after page load
-  setTimeout(() => {
-    if (slides[1]) loadSlideVideo(slides[1]);
-  }, 2000);
 
   if (prevBtn) {
     prevBtn.addEventListener('click', () => {
@@ -362,7 +351,9 @@ async function initHomeFavorites() {
 
     // IF NO PRODUCTS ARE MARKED AS FAVORITE, DO NOT SHOW THIS SECTION AT ALL
     if (prods.length === 0) {
-      section.style.display = 'none';
+      if (!grid.querySelector('.product-card-item')) {
+        section.style.display = 'none';
+      }
       return;
     }
 
@@ -370,10 +361,19 @@ async function initHomeFavorites() {
     section.style.display = 'block';
     homeFavProducts = prods;
 
+    prods.forEach(product => {
+      let defaultPkg = (product.packages && product.packages.find(p => p.is_default)) || (product.packages && product.packages[0]) || { size: '100g', price: 65 };
+      homeFavSelectedPackages[product.id] = defaultPkg;
+    });
+
+    // Preserve SSR static cards if already present in HTML (prevents layout shift & improves GEO readability)
+    if (grid.querySelector('.product-card-item')) {
+      return;
+    }
+
     let html = '';
     prods.forEach(product => {
-      let defaultPkg = (product.packages && product.packages.find(p => p.is_default)) || (product.packages && product.packages[0]) || { size: '200g', price: 180 };
-      homeFavSelectedPackages[product.id] = defaultPkg;
+      let defaultPkg = homeFavSelectedPackages[product.id];
 
       let pillsHtml = '';
       if (product.packages && product.packages.length > 0) {
@@ -454,11 +454,24 @@ function selectHomeFavPackage(productId, size, price, event) {
 function homeFavAddCart(productId, event) {
   if (event) event.stopPropagation();
   const product = homeFavProducts.find(p => p.id === productId);
-  if (!product) return;
+  let productName = product ? product.name : '';
+  let pkgSize = '';
 
-  const pkg = homeFavSelectedPackages[productId] || (product.packages ? product.packages[0] : null);
-  const pkgSize = pkg ? pkg.size : '200g';
-  openInquiryModal(product.name, pkgSize);
+  if (product) {
+    const pkg = homeFavSelectedPackages[productId] || (product.packages ? product.packages[0] : null);
+    pkgSize = pkg ? pkg.size : '100g';
+  } else {
+    const card = document.getElementById(`home-fav-card-${productId}`);
+    if (card) {
+      const titleEl = card.querySelector('.card-title');
+      const activePill = card.querySelector('.pkg-pill.active');
+      productName = titleEl ? titleEl.textContent.trim() : '';
+      pkgSize = activePill ? activePill.textContent.trim() : '100g';
+    }
+  }
+
+  if (!productName) return;
+  openInquiryModal(productName, pkgSize);
 }
 
 function navigateToDetail(productName, event) {

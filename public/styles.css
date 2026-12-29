@@ -1467,7 +1467,8 @@ footer a, .rich-footer a {
   margin-bottom: 12px;
 }
 
-.modal-card-light h3 {
+.modal-card-light h3,
+.modal-card-light h4 {
   font-family: var(--font-heading);
   font-size: 1.3rem;
   margin-bottom: 18px;
@@ -2037,7 +2038,8 @@ body.private-label-page .pl-process-section {
   box-shadow: 0 15px 40px rgba(73, 17, 1, 0.25);
 }
 
-.pl-cta-content h3 {
+.pl-cta-content h3,
+.pl-cta-content h4 {
   font-family: var(--font-heading);
   font-size: 2rem;
   font-weight: 800;
@@ -4524,7 +4526,8 @@ body.shop-page,
   margin: 0 0 18px;
 }
 
-.blog-article-body h2 {
+.blog-article-body h2,
+.blog-article-body h3 {
   font-family: 'Outfit', 'Plus Jakarta Sans', sans-serif;
   font-size: 1.42rem;
   font-weight: 700;
@@ -4572,7 +4575,8 @@ body.shop-page,
   flex-wrap: wrap;
 }
 
-.blog-cta-text h3 {
+.blog-cta-text h3,
+.blog-cta-text h4 {
   font-family: 'Outfit', sans-serif;
   font-size: 1.25rem;
   font-weight: 800;
@@ -4696,7 +4700,8 @@ body.shop-page,
   padding: 24px 24px 22px;
 }
 
-.seo-info-card h3 {
+.seo-info-card h3,
+.seo-info-card h4 {
   font-family: 'Outfit', sans-serif;
   font-size: 1.12rem;
   font-weight: 700;

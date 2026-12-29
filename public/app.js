@@ -393,12 +393,12 @@ async function initHomeFavorites() {
       html += `
         <div class="product-card-item" id="home-fav-card-${product.id}" style="border-radius: 0px !important; cursor: pointer; position: relative; background: #ffffff; border: 1px solid #ececec; padding: 16px; display: flex; flex-direction: column; justify-content: space-between; box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);" onclick="navigateToDetail('${encodeURIComponent(product.name)}', event)">
           <div class="card-img-wrapper" style="position: relative; width: 100%; height: 230px; background-color: #ffffff; border-radius: 0px !important; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 10px; margin-bottom: 14px;">
-            <img src="${product.image}" alt="${product.name}" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 0px !important;" onerror="this.src='images/logo.png'">
+            <img src="${product.image}" alt="${product.name}" title="${product.name}" width="1200" height="1200" style="max-width: 100%; max-height: 100%; object-fit: contain; border-radius: 0px !important;" onerror="this.src='images/logo.webp'">
           </div>
           
           <div class="card-details" style="display: flex; flex-direction: column; gap: 8px; flex-grow: 1;">
             <div class="card-name-btn-row" style="display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-top: 4px; margin-bottom: 6px;">
-              <h3 class="card-title" style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.02rem; font-weight: 700; color: #111827; flex: 1; line-height: 1.3;">${product.name}</h3>
+              <h4 class="card-title" style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 1.02rem; font-weight: 700; color: #111827; flex: 1; line-height: 1.3;">${product.name}</h4>
               <button type="button" class="btn-card-add-cart" style="background: linear-gradient(135deg, #d48806, #ff9800); color: #ffffff; border: none; border-radius: 0px !important; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 0.78rem; font-weight: 700; padding: 6px 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 5px; white-space: nowrap; flex-shrink: 0; box-shadow: 0 2px 8px rgba(212, 136, 6, 0.25);" title="Add to Cart" onclick="homeFavAddCart(${product.id}, event)">
                 <i class="fa-solid fa-cart-shopping"></i> Add to Cart
               </button>

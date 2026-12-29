@@ -61,7 +61,8 @@
   <!-- GOOGLE FONTS -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
   
   <!-- FONT AWESOME ICONS -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
@@ -746,7 +747,7 @@
           <!-- LEFT COLUMN: MAIN IMAGE & THUMBNAIL SLIDER STRIP -->
           <div class="pd-gallery-card">
             <div class="pd-main-img-box">
-              <img loading="lazy" decoding="async" id="pd-main-img" src="images/logo.png" alt="Product Image" onerror="this.src='images/logo.png'">
+              <img loading="lazy" decoding="async" id="pd-main-img" src="images/logo.webp" alt="Product Image" onerror="this.src='images/logo.png'" width="500" height="348">
             </div>
 
             <!-- THUMBNAIL SLIDER STRIP -->
@@ -829,6 +830,36 @@
     </div>
   </section>
 
+  <!-- PRODUCT QUALITY & EXPORT OVERVIEW -->
+  <section class="seo-info-section">
+    <div class="seo-info-container">
+      <h2 class="seo-info-heading">SARVAMTA Quality Assurance &amp; Custom Supply</h2>
+      <p class="seo-info-intro">
+        All SARVAMTA ground and whole spices are sourced from leading Indian growing belts and milled cleanly at our Ahmedabad facility. Whether ordering single packs or full export consignments, you receive consistent flavour, vibrant natural colour, and certified food safety.
+      </p>
+      <div class="seo-info-grid">
+        <div class="seo-info-card">
+          <h3>Laboratory Tested Purity</h3>
+          <p>
+            Strict quality checks verify moisture levels, natural curcumin and ASTA colour values, and microbial safety under FSSAI, ISO, and HACCP guidelines.
+          </p>
+        </div>
+        <div class="seo-info-card">
+          <h3>Retail &amp; Export Packaging</h3>
+          <p>
+            Choose from 100g, 200g, 500g, and 1 kg retail pouches or request 5 kg, 10 kg, and 25 kg multi-wall bags suited for wholesale and overseas shipping.
+          </p>
+        </div>
+        <div class="seo-info-card">
+          <h3>White Label Customization</h3>
+          <p>
+            Every SKU in our catalog can also be produced and sealed under your private label brand name with custom artwork and export-compliant labelling.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- RICH MODERN FOOTER SECTION -->
   <footer class="rich-footer">
     <div class="footer-top-wrap">
@@ -844,7 +875,7 @@
 
         <!-- Col 2: Quick Links -->
         <div class="footer-col">
-          <h4 class="footer-title">Quick Links</h4>
+          <h3 class="footer-title">Quick Links</h3>
           <ul class="footer-links">
             <li><a href="/"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
             <li><a href="shop"><i class="fa-solid fa-chevron-right"></i> Shop Now</a></li>
@@ -858,7 +889,7 @@
 
         <!-- Col 3: Spices & Services -->
         <div class="footer-col">
-          <h4 class="footer-title">Our Services</h4>
+          <h3 class="footer-title">Our Services</h3>
           <ul class="footer-links">
             <li><a href="products"><i class="fa-solid fa-chevron-right"></i> Whole Spices</a></li>
             <li><a href="shop"><i class="fa-solid fa-chevron-right"></i> Ground Spices</a></li>
@@ -870,7 +901,7 @@
 
         <!-- Col 4: Location & Contact -->
         <div class="footer-col">
-          <h4 class="footer-title">Contact & Location</h4>
+          <h3 class="footer-title">Contact & Location</h3>
           <ul class="footer-contact-list">
             <li>
               <i class="fa-solid fa-industry"></i>
@@ -1029,7 +1060,7 @@
         galleryImages.forEach((img, idx) => {
           thumbsHtml += `
             <div class="pd-thumb-item ${idx === 0 ? 'active' : ''}" onclick="switchMainImage(this, '${img}')">
-              <img loading="lazy" decoding="async" src="${img}" alt="${p.name} image ${idx+1}" onerror="this.src='images/logo.png'">
+              <img loading="lazy" decoding="async" src="${img}" alt="${p.name} image ${idx+1}" width="1200" height="1200" onerror="this.src='images/logo.webp'">
             </div>
           `;
         });
@@ -1202,7 +1233,7 @@
         html += `
           <div class="pd-sim-card" id="sim-card-${p.id}" onclick="navigateToProduct('${encodeURIComponent(p.name)}', event)">
             <div class="card-img-wrapper">
-              <img loading="lazy" decoding="async" src="${p.image}" alt="${p.name}" onerror="this.src='images/logo.png'">
+              <img loading="lazy" decoding="async" src="${p.image}" alt="${p.name}" width="1200" height="1200" onerror="this.src='images/logo.webp'">
             </div>
             
             <div class="card-details">

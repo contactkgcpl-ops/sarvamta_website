@@ -4651,6 +4651,73 @@ body.shop-page,
   color: #111827;
 }
 
+/* ==========================================================================
+   SEO CONTENT OVERVIEW BLOCKS (SUBTLE, BRAND-MATCHED READABLE SECTIONS)
+   ========================================================================== */
+.seo-info-section {
+  background: #fdfaf5;
+  border-top: 1px solid #ece6dc;
+  padding: 56px 0;
+}
+
+.seo-info-container {
+  max-width: 1350px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.seo-info-heading {
+  font-family: 'Cinzel', serif;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #260802;
+  margin: 0 0 12px;
+  line-height: 1.28;
+}
+
+.seo-info-intro {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.98rem;
+  line-height: 1.72;
+  color: #4b5563;
+  max-width: 920px;
+  margin: 0 0 28px;
+}
+
+.seo-info-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.seo-info-card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  padding: 24px 24px 22px;
+}
+
+.seo-info-card h3 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #260802;
+  margin: 0 0 10px;
+}
+
+.seo-info-card p {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.93rem;
+  line-height: 1.68;
+  color: #4b5563;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .seo-info-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (max-width: 991px) {
   .blog-list-container,
   .blog-detail-container {

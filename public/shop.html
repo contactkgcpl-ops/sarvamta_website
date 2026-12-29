@@ -53,7 +53,8 @@
   <!-- GOOGLE FONTS -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Montserrat:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Montserrat:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Montserrat:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
 
   <!-- FONT AWESOME ICONS -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
@@ -106,7 +107,7 @@
             <i class="fa-solid fa-magnifying-glass search-icon"></i>
             <input type="text" id="shop-search-input" class="shop-search-input" placeholder="Search product by name...">
           </div>
-          <span class="shop-product-count" id="shop-product-count">15 products</span>
+          <span class="shop-product-count" id="shop-product-count">4 products</span>
         </div>
 
         <div class="shop-toolbar-right">
@@ -144,12 +145,42 @@
     </div>
   </main>
 
+  <!-- SHOPPING & BULK ORDER OVERVIEW -->
+  <section class="seo-info-section">
+    <div class="seo-info-container">
+      <h2 class="seo-info-heading">Factory-Direct Indian Spices &amp; Flexible Pack Sizes</h2>
+      <p class="seo-info-intro">
+        Order authentic Red Chilli Powder, Turmeric Powder, Coriander Powder, and Kumathi Kashmiri Chilli Powder directly from SARVAMTA Food and Spices Pvt. Ltd. We supply freshly milled spices packaged in moisture-lock pouches for retail kitchens, wholesalers, and global exporters.
+      </p>
+      <div class="seo-info-grid">
+        <div class="seo-info-card">
+          <h3>Fresh Grinding &amp; Purity Guarantee</h3>
+          <p>
+            Every spice powder is hygienically processed without artificial colouring or fillers, retaining natural essential oils so you use up to 20% less per dish.
+          </p>
+        </div>
+        <div class="seo-info-card">
+          <h3>100g to 1 kg &amp; Bulk Options</h3>
+          <p>
+            Select convenient 100g, 200g, 500g, and 1 kg consumer packs online, or request bulk wholesale pricing and export sacks tailored to your order volume.
+          </p>
+        </div>
+        <div class="seo-info-card">
+          <h3>Private Label &amp; Export Ready</h3>
+          <p>
+            Want these signature spices packed under your own brand logo? Visit our Private Label page or submit a quick inquiry for custom packaging support.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- QUICK VIEW PRODUCT MODAL -->
   <div id="quickview-modal" class="shop-modal-overlay">
     <div class="shop-modal-card">
       <button class="shop-modal-close" id="quickview-close-btn">&times;</button>
       <div class="modal-img-col">
-        <img loading="lazy" decoding="async" id="qv-img" src="" alt="Product Detail Image">
+        <img loading="lazy" decoding="async" id="qv-img" src="images/logo.webp" alt="Product Detail Image" width="1200" height="1200">
       </div>
       <div class="modal-info-col">
         <div>
@@ -209,7 +240,7 @@
 
         <!-- Col 2: Quick Links -->
         <div class="footer-col">
-          <h4 class="footer-title">Quick Links</h4>
+          <h3 class="footer-title">Quick Links</h3>
           <ul class="footer-links">
             <li><a href="/"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
             <li><a href="shop"><i class="fa-solid fa-chevron-right"></i> Shop Now</a></li>
@@ -223,7 +254,7 @@
 
         <!-- Col 3: Spices & Services -->
         <div class="footer-col">
-          <h4 class="footer-title">Our Services</h4>
+          <h3 class="footer-title">Our Services</h3>
           <ul class="footer-links">
             <li><a href="products"><i class="fa-solid fa-chevron-right"></i> Whole Spices</a></li>
             <li><a href="shop"><i class="fa-solid fa-chevron-right"></i> Ground Spices</a></li>
@@ -235,7 +266,7 @@
 
         <!-- Col 4: Location & Contact -->
         <div class="footer-col">
-          <h4 class="footer-title">Contact & Location</h4>
+          <h3 class="footer-title">Contact & Location</h3>
           <ul class="footer-contact-list">
             <li>
               <i class="fa-solid fa-industry"></i>
@@ -441,7 +472,7 @@
         html += `
           <div class="product-card-item" id="product-card-${product.id}" style="border-radius: 0px !important; cursor: pointer;" onclick="navigateToDetail('${encodeURIComponent(product.name)}', event)">
             <div class="card-img-wrapper" style="border-radius: 0px !important;">
-              <img loading="lazy" decoding="async" src="${product.image}" alt="${product.name}" style="border-radius: 0px !important;" onerror="this.src='images/logo.png'">
+              <img loading="lazy" decoding="async" src="${product.image}" alt="${product.name}" width="1200" height="1200" style="border-radius: 0px !important;" onerror="this.src='images/logo.webp'">
             </div>
             
             <div class="card-details">
